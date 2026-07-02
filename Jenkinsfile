@@ -6,7 +6,8 @@ pipeline {
 
         stage('Checkout Code') {
             steps {
-                git 'https://github.com/kiran2-k/jenkines-practies.git'
+                git branch: 'main',
+            url: 'https://github.com/kiran2-k/jenkines-practies.git'
             }
         }
 
